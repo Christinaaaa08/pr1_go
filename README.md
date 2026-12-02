@@ -60,8 +60,8 @@ go run main.go
 ```
 
 ## Скріншот роботи
+<img width="1051" height="218" alt="image" src="https://github.com/user-attachments/assets/1b22ff58-6552-4548-9068-41bdfe09afad" />
 
-![Результат роботи програми](screenshots/result.png)
 
 ## Розбір коду простими словами
 
